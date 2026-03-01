@@ -1,0 +1,19 @@
+[project]
+name = "travel-agent"
+version = "0.1.0"
+description = "旅行助手 Agent，结合天气和高德地图 MCP 服务实现智能出行规划"
+requires-python = ">=3.11"
+
+dependencies = [
+    # 核心依赖
+    "openai-agents>=0.1.0",
+    "anthropic>=0.40.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1"
+]
+
+[project.scripts]
+travel-agent = "travel_agent.main:main"
+
+[tool.uv]
+package = true
